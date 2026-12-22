@@ -36,7 +36,10 @@ lab8/
 ├── functions.hpp # Заголовочный файл (объявления)
 ├── functions.cpp # Реализация функций C++
 └── README.md
-Python (1oe.py)
+
+---
+
+##Python (1oe.py)
 #loe
 def is_prime(n: int) -> bool:
     if n < 2:
